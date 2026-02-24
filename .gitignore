@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Old module folders - to be deleted
+conditions/
+permissions/
+product/
+product.s/
+project/
+role/
+role_permissions/
+stress/
+.venv/
+__pycache__/
+*.pyc

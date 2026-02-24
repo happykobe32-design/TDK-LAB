@@ -1,0 +1,25 @@
+{
+    "include": [
+        "main.py",
+        "database.py",
+        "users_model.py",
+        "api"
+    ],
+    "exclude": [
+        ".venv",
+        ".git",
+        "permissions",
+        "product",
+        "product.s",
+        "project",
+        "role",
+        "role_permissions",
+        "stress",
+        "api/run_cards",
+        "api/task",
+        "**/__pycache__",
+        "**/*.pyc"
+    ],
+    "pythonVersion": "3.14",
+    "typeCheckingMode": "off"
+}
